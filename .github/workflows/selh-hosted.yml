@@ -1,17 +1,18 @@
 name: Demo Self-hosted runner
 
-on: 
+on:
   workflow_dispatch:
   push:
     branches:
-      - 'feature/demo'
+      - feature/demo
 
 jobs:
-    unit-testing:
-        name: Demo self hosted
-        runs-on: self-hosted
-        steps:
-        - name: Echo content
-          run: |
-            echo OK
-            sleep 150s
+  unit-testing:
+    name: Demo self hosted
+    runs-on: self-hosted
+
+    steps:
+      - name: Echo content
+        run: |
+          echo OK
+          sleep 150s
