@@ -2,7 +2,9 @@ name: Demo Self-hosted runner
 
 on: 
   workflow_dispatch:
-# demo 2
+  push:
+    branches:
+      - 'feature/demo'
 
 jobs:
     unit-testing:
