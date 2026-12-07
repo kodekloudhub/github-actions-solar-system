@@ -2,8 +2,7 @@ name: Demo Self-hosted runner
 
 on: 
   workflow_dispatch:
-# demo
-jobs:
+# demo 2
     unit-testing:
         name: Unit Testing
         runs-on: self-hosted
