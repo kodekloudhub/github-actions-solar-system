@@ -1,4 +1,4 @@
-name: Solar System Workflow
+name: Demo Self-hosted runner
 
 on: 
   workflow_dispatch:
