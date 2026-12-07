@@ -1,0 +1,16 @@
+name: Demo Self-hosted runner
+
+on: 
+  workflow_dispatch:
+  # push:
+  #   branches:
+  #     - 'feature/demo'
+jobs:
+    unit-testing:
+        name: Unit Testing
+        runs-on: self-hosted
+        steps:
+        - name: Echo content
+          run: |
+            echo OK
+            sleep 15s
