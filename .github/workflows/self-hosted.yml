@@ -6,7 +6,7 @@ on:
 
 jobs:
     unit-testing:
-        name: Unit Testing
+        name: Demo self hosted
         runs-on: self-hosted
         steps:
         - name: Echo content
